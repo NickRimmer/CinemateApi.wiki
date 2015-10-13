@@ -6,8 +6,10 @@ Here you are can find how use it. All samples in CinemateApiTest.
 * StatsTests - test and samples all "stats" methods
 * AccountTests - test and samples all "account" methods
 
+_For correct test, set CinemateApitTests.Constants. fields as you need_
+
 ## Basic usage
-    var cinemate = new CinemateApi.Cinemate(Constants.BaseUrl, Constants.ApiKey);
+    var cinemate = new CinemateApi.Cinemate("http://api.cinemate.cc", "your_api_key");
 
     //for example try get info about movie
     var cinemate = new CinemateApi.Cinemate(Constants.BaseUrl, Constants.ApiKey);
